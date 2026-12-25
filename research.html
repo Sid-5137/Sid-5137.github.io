@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research and tools, Siddhartha Mallavolu</title>
+<meta name="description" content="A PLOS ONE paper and the tools used in each project.">
+<link rel="icon" href="img/scratch.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header><nav aria-label="Main"><ul class="bar">
+<li class="me"><a href="index.html">Siddhartha Mallavolu</a></li>
+<li><details class="menu"><summary>Projects</summary><ul>
+<li class="group">Computer vision</li>
+<li><a href="projects/edgelite.html">EdgeLite-MTAN</a></li>
+<li><a href="projects/fetal.html">Fetal head landmarks</a></li>
+<li><a href="projects/lung.html">Lung cancer classification</a></li>
+<li class="group">Audio and speech</li>
+<li><a href="projects/bandmamba.html">BandMamba-Light</a></li>
+<li><a href="projects/separation.html">Audio-visual speech separation</a></li>
+<li><a href="projects/translator.html">AI Speech Translator</a></li>
+<li class="group">LLM applications</li>
+<li><a href="projects/clinical.html">Clinical document agent</a></li>
+<li><a href="projects/secretary.html">Company Secretary Desk</a></li>
+<li><a href="projects/qa.html">QA Agent</a></li>
+<li><a href="projects/jobpilot.html">JobPilot</a></li>
+<li><a href="projects/saajhi.html">Saajhi</a></li>
+<li class="group">Systems and foundations</li>
+<li><a href="projects/pulsecheck.html">PulseCheck</a></li>
+<li><a href="projects/anomaly.html">Network anomaly detection</a></li>
+<li><a href="projects/scratch.html">Neural networks from scratch</a></li>
+</ul></details></li>
+<li><a href="research.html" aria-current="page">Research</a></li>
+<li class="os"><a href="opensource.html">Open source</a></li>
+<li><a href="experience.html">Experience</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li class="end"><button type="button" id="still" hidden>Stop animations</button></li>
+</ul></nav></header>
+<main id="main" class="pair">
+<section class="win ">
+<div class="title"><a class="close" href="index.html" aria-label="Close this window"></a><span><h1>Research</h1></span></div>
+
+<div class="body" tabindex="0">
+<h2 id="paper">A paper in PLOS ONE</h2>
+<p>Published in May 2025. The system separates voices that overlap in a video, matches each voice to a person and lets you set each volume. It came out of my research internship at Samsung PRISM.</p>
+<ul class="buttons"><li><a class="default" href="https://doi.org/10.1371/journal.pone.0321856">Read the paper</a></li><li><a href="projects/separation.html">See the project</a></li></ul>
+</div>
+</section>
+<section class="win back">
+<div class="title"><span><h2>Tools</h2></span></div>
+
+<div class="body" tabindex="0">
+<table class="grid tools"><tr><th scope="col">Used in several projects</th><th scope="col">Where</th></tr>
+<tr><th scope="row">PyTorch</th><td><a href="projects/edgelite.html">EdgeLite-MTAN</a>, <a href="projects/fetal.html">Fetal head landmarks</a>, <a href="projects/lung.html">Lung cancer classification</a>, <a href="projects/bandmamba.html">BandMamba-Light</a>, <a href="projects/separation.html">Audio-visual speech separation</a>, <a href="projects/scratch.html">Neural networks from scratch</a></td></tr>
+<tr><th scope="row">LangGraph</th><td><a href="projects/clinical.html">Clinical document agent</a>, <a href="projects/secretary.html">Company Secretary Desk</a></td></tr>
+<tr><th scope="row">FastAPI</th><td><a href="projects/clinical.html">Clinical document agent</a>, <a href="projects/secretary.html">Company Secretary Desk</a>, <a href="projects/qa.html">QA Agent</a>, <a href="projects/jobpilot.html">JobPilot</a>, <a href="projects/pulsecheck.html">PulseCheck</a></td></tr>
+<tr><th scope="row">React</th><td><a href="projects/clinical.html">Clinical document agent</a>, <a href="projects/secretary.html">Company Secretary Desk</a></td></tr>
+</table>
+<table class="grid tools"><tr><th scope="col">Project</th><th scope="col">Tools used only there</th></tr>
+<tr><th scope="row"><a href="projects/edgelite.html">EdgeLite-MTAN</a></th><td>ONNX</td></tr>
+<tr><th scope="row"><a href="projects/lung.html">Lung cancer classification</a></th><td>DenseNet-121</td></tr>
+<tr><th scope="row"><a href="projects/bandmamba.html">BandMamba-Light</a></th><td>Mamba</td></tr>
+<tr><th scope="row"><a href="projects/translator.html">AI Speech Translator</a></th><td>Whisper, Gradio, Docker</td></tr>
+<tr><th scope="row"><a href="projects/clinical.html">Clinical document agent</a></th><td>TypeScript</td></tr>
+<tr><th scope="row"><a href="projects/secretary.html">Company Secretary Desk</a></th><td>ChromaDB, BM25</td></tr>
+<tr><th scope="row"><a href="projects/qa.html">QA Agent</a></th><td>Selenium</td></tr>
+<tr><th scope="row"><a href="projects/jobpilot.html">JobPilot</a></th><td>SQLite</td></tr>
+<tr><th scope="row"><a href="projects/pulsecheck.html">PulseCheck</a></th><td>Redis, PostgreSQL, Kubernetes, Jenkins</td></tr>
+<tr><th scope="row"><a href="projects/anomaly.html">Network anomaly detection</a></th><td>XGBoost, SHAP</td></tr>
+<tr><th scope="row"><a href="projects/scratch.html">Neural networks from scratch</a></th><td>NumPy</td></tr>
+</table>
+<p>I have also worked with TensorFlow, Keras, scikit-learn, Hugging Face Transformers, OpenCV, YOLO, Detectron2, SAM, MediaPipe, TensorRT, NVIDIA Jetson, GitHub Actions, SQL and C++.</p>
+</div>
+</section>
+</main>
+<script src="site.js"></script>
+</body>
+</html>

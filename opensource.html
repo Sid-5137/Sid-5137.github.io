@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open source, Siddhartha Mallavolu</title>
+<meta name="description" content="A merged fix in Keras.">
+<link rel="icon" href="img/scratch.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header><nav aria-label="Main"><ul class="bar">
+<li class="me"><a href="index.html">Siddhartha Mallavolu</a></li>
+<li><details class="menu"><summary>Projects</summary><ul>
+<li class="group">Computer vision</li>
+<li><a href="projects/edgelite.html">EdgeLite-MTAN</a></li>
+<li><a href="projects/fetal.html">Fetal head landmarks</a></li>
+<li><a href="projects/lung.html">Lung cancer classification</a></li>
+<li class="group">Audio and speech</li>
+<li><a href="projects/bandmamba.html">BandMamba-Light</a></li>
+<li><a href="projects/separation.html">Audio-visual speech separation</a></li>
+<li><a href="projects/translator.html">AI Speech Translator</a></li>
+<li class="group">LLM applications</li>
+<li><a href="projects/clinical.html">Clinical document agent</a></li>
+<li><a href="projects/secretary.html">Company Secretary Desk</a></li>
+<li><a href="projects/qa.html">QA Agent</a></li>
+<li><a href="projects/jobpilot.html">JobPilot</a></li>
+<li><a href="projects/saajhi.html">Saajhi</a></li>
+<li class="group">Systems and foundations</li>
+<li><a href="projects/pulsecheck.html">PulseCheck</a></li>
+<li><a href="projects/anomaly.html">Network anomaly detection</a></li>
+<li><a href="projects/scratch.html">Neural networks from scratch</a></li>
+</ul></details></li>
+<li><a href="research.html">Research</a></li>
+<li class="os"><a href="opensource.html" aria-current="page">Open source</a></li>
+<li><a href="experience.html">Experience</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li class="end"><button type="button" id="still" hidden>Stop animations</button></li>
+</ul></nav></header>
+<main id="main" class="middle">
+<section class="win ">
+<div class="title"><a class="close" href="index.html" aria-label="Close this window"></a><span><h1>Open source</h1></span></div>
+
+<div class="body" tabindex="0">
+<h2>A fix in Keras</h2>
+<p>Keras can run on PyTorch. There, six operations such as sum and max ignored the keepdims option when they reduced a whole tensor, so the result lost its dimensions without any error. My fix was merged.</p>
+<table class="grid"><tr><th scope="col">Sum of a (2, 3) tensor, keepdims on</th><th scope="col">Shape</th></tr><tr><td>Before the fix</td><td><code>()</code></td></tr><tr><td>After the fix</td><td><code>(1, 1)</code></td></tr></table>
+<ul class="buttons"><li><a class="default" href="https://github.com/keras-team/keras/pull/23535">See the pull request</a></li></ul>
+</div>
+</section>
+</main>
+<script src="site.js"></script>
+</body>
+</html>
